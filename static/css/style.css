@@ -1,0 +1,11 @@
+body{
+    text-align: center;
+}
+.container{
+    background-color: #FFE5CC;
+    padding: 10px 15px;
+    max-width: auto;
+    margin: auto;
+    border-radius: 5px;
+
+}
